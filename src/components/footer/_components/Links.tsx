@@ -16,15 +16,15 @@ const Links = ({ className }: CLASSNAME) => {
     },
     {
       name: t("Online now"),
-      href: "/online",
+      href: "",
     },
     {
       name: t("Partners"),
-      href: "/partners",
+      href: "",
     },
     {
       name: t("Activity"),
-      href: "/activity",
+      href: "",
     },
   ];
   return (

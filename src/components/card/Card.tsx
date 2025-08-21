@@ -70,7 +70,7 @@ const Card = ({ image, name, adress, searching, date, numInmages }: CARD) => {
       <div className="py-2 px-4 bg-[#F1F4F7] shadow-sm flex items-center justify-between">
         <div className="flex items-center gap-8">
           <AddFavorite />
-          <Link href={""} className="block w-5 h-5 relative">
+          <Link href={"/messages"} className="block w-5 h-5 relative">
             <Image
               src={chat_card_icon}
               alt="chat icon"

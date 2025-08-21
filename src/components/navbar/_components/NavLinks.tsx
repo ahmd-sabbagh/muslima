@@ -72,6 +72,7 @@ const NavLinks = ({ state, setState }: Props) => {
                 "flex items-center justify-between",
                 link.href === pathname ? "text-main font-bold" : "text-gray"
               )}
+              onClick={() => setState(false)}
             >
               <span>{link.name}</span>
               <span className=" text-[#141F1F] lg:hidden ltr:rotate-180">
@@ -81,7 +82,7 @@ const NavLinks = ({ state, setState }: Props) => {
           ))}
         </div>
         <div className="lg:hidden mt-10 flex items-center justify-between">
-          <ProfileWidget />
+          <ProfileWidget setState={setState} />
           <span className=" text-[#141F1F] lg:hidden ltr:rotate-180">
             <IoIosArrowBack />
           </span>
