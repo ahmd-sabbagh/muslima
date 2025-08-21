@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Afghanistan",
+    "code": "AF",
+    "emoji": "🇦🇫",
+    "flag": "https://flagcdn.com/w320/af.png"
+  },
+  {
+    "name": "Albania",
+    "code": "AL",
+    "emoji": "🇦🇱",
+    "flag": "https://flagcdn.com/w320/al.png"
+  },
+  {
+    "name": "Algeria",
+    "code": "DZ",
+    "emoji": "🇩🇿",
+    "flag": "https://flagcdn.com/w320/dz.png"
+  },
+  {
+    "name": "Egypt",
+    "code": "EG",
+    "emoji": "🇪🇬",
+    "flag": "https://flagcdn.com/w320/eg.png"
+  },
+  {
+    "name": "France",
+    "code": "FR",
+    "emoji": "🇫🇷",
+    "flag": "https://flagcdn.com/w320/fr.png"
+  },
+  {
+    "name": "Germany",
+    "code": "DE",
+    "emoji": "🇩🇪",
+    "flag": "https://flagcdn.com/w320/de.png"
+  },
+  {
+    "name": "India",
+    "code": "IN",
+    "emoji": "🇮🇳",
+    "flag": "https://flagcdn.com/w320/in.png"
+  },
+  {
+    "name": "Japan",
+    "code": "JP",
+    "emoji": "🇯🇵",
+    "flag": "https://flagcdn.com/w320/jp.png"
+  },
+  {
+    "name": "Saudi Arabia",
+    "code": "SA",
+    "emoji": "🇸🇦",
+    "flag": "https://flagcdn.com/w320/sa.png"
+  },
+  {
+    "name": "United States",
+    "code": "US",
+    "emoji": "🇺🇸",
+    "flag": "https://flagcdn.com/w320/us.png"
+  }
+]

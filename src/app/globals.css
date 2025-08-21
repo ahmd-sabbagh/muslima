@@ -3,19 +3,127 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --title-color: #282929;
+  --desc-color: #718096;
+  --main-color: #72208d;
+  --red-color: #fc5a5a;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+}
+/* container */
+.container {
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 767px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
   }
 }
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+/* Small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
 }
+/* Medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* Large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1200px;
+  }
+}
+/* container */
+/* colors */
+.text-gray {
+  color: #4f4f4f;
+}
+.title-color {
+  color: var(--title-color);
+}
+.text-main {
+  color: var(--main-color);
+}
+.desc-color {
+  color: var(--desc-color);
+}
+.text-red {
+  color: var(--red-color);
+}
+.bg-main {
+  background-color: var(--main-color);
+}
+.bg-red {
+  background-color: var(--red-color);
+}
+.border-color {
+  border-color: #dbdde0;
+}
+.border-main-color {
+  border-color: var(--main-color);
+}
+.box-shadow {
+  box-shadow: 0 0 20px #0000001a;
+}
+/* colors */
+/* Ruols */
+.flex-c {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+button {
+  cursor: pointer;
+}
+/* Ruols */
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+/* hide scroll bar */
+.h-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.h-scroll {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+input,
+textarea {
+  outline: none;
+  font-size: 14px;
+  caret-color: var(--main-color);
+}
+input::placeholder,
+textarea::placeholder {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--desc-color);
+}
+/* nav */
+@media (max-width: 1024px) {
+  .nav-clip {
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+  }
+}
+/* nav */
+/* persone details page */
+.table-odd:nth-child(odd) > div {
+  background-color: #eef2f5;
+}
+/* persone details page */
