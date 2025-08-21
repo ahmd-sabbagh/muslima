@@ -2,7 +2,6 @@ import React from "react";
 import BgAuth from "../_components/BgAuth";
 import BgWhite from "../_components/BgWhite";
 import { useTranslations } from "next-intl";
-import AddImage from "../_components/AddImage";
 import Form from "./Form";
 import Content from "./Content";
 
