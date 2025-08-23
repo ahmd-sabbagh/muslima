@@ -28,7 +28,7 @@ const OpacityScreen = ({ state, setState, children, className }: Props) => {
             ease: "easeInOut",
           }}
           className={cn(
-            "h-screen w-full fixed bg-black/30 top-0 start-0 z-[100]",
+            "h-screen w-full fixed bg-black/30 top-0 start-0 z-[240]",
             className ? className : "lg:hidden"
           )}
           onClick={clickHandel}
