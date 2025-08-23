@@ -25,9 +25,9 @@ const PersonDetailsTable: React.FC<Props> = ({
   return (
     <div className={cn(className)}>
       <div className="grid grid-cols-3">
-        <h4 className="title-color font-bold md:text-xl">{title}</h4>
-        <p className="text-center desc-color">{qualitiesLabel}</p>
-        <p className="text-center desc-color">{lookingForLabel}</p>
+        <h4 className="title-color font-bold text-sm line-clamp-1 md:text-xl">{title}</h4>
+        <p className="text-center desc-color text-sm md:text-base line-clamp-1">{qualitiesLabel}</p>
+        <p className="text-center desc-color text-sm md:text-base line-clamp-1">{lookingForLabel}</p>
       </div>
 
       <div className="mt-2 md:mt-4">

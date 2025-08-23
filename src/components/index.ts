@@ -15,6 +15,7 @@ import PersonDetailsTable from "./personDetailsTable/PersonDetailsTable";
 import BgHeaderPersonDetailsPage from "./bgHeaderPersonDetailsPage/BgHeaderPersonDetailsPage";
 import Matching from "./matching/Matching";
 import TabsNavbar from "./navbarTaps/NavbarTaps";
+import MobileSocialIcons from './mobileSocialIcons/MobileSocialIcons'
 
 export {
   SelectCountries,
@@ -33,5 +34,6 @@ export {
   PersonDetailsTable,
   BgHeaderPersonDetailsPage,
   TabsNavbar,
+  MobileSocialIcons,
   Matching
 };

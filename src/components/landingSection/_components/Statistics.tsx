@@ -33,7 +33,7 @@ const Statistics = () => {
           key={idx}
           className="relative w-10 h-10 md:w-[50px] md:h-[50px] rounded-full flex-c bg-white shadow-sm"
         >
-          <div className="bg-main absolute w-[18px] h-[18px] rounded-full flex-c text-[10px] text-white top-0 start-0">
+          <div className="bg-main absolute w-[18px] h-[18px] rounded-full flex-c text-[10px] text-white top-0 start-0 z-10">
             {item.num}
           </div>
           <div className="relative w-5 h-5">

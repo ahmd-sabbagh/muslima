@@ -24,7 +24,7 @@ const TabsNavbar: React.FC<Props> = ({ state, setState, tabs, className }) => {
           type="button"
           key={idx}
           className={cn(
-            "flex-c py-3 px-6 rounded-xl text-sm sm:text-base grow transition",
+            "flex-c py-3 px-3 md:px-6 rounded-xl text-sm sm:text-base grow transition",
             state === tab.value
               ? "bg-main text-white font-bold"
               : "text-gray opacity-40 hover:opacity-70"
