@@ -29,7 +29,7 @@ const MobileSocialIcons: React.FC = () => {
     return null;
   }
   return (
-    <div className="px-[15px] sticky bottom-5 w-full md:hidden z-[200] mt-11 md:mt-24">
+    <div className="px-[15px] sticky bottom-5 w-full md:hidden z-[150] mt-11 md:mt-24">
       <div className="p-4 rounded-xl bg-main box-shadow flex items-center justify-between">
         {data.map((item, idx) => (
           <Link

@@ -40,7 +40,7 @@ const NavLinks = ({ state, setState }: Props) => {
     <>
       <OpacityScreen state={state} setState={setState} />
       <nav
-        className="nav-clip absolute lg:relative w-full lg:w-fit z-[250] top-0 start-0 bg-white shadow-md lg:shadow-none lg:bg-transparent px-6 py-[30px] lg:p-0 transition-all duration-500"
+        className="nav-clip fixed lg:relative w-full lg:w-fit z-[250] top-0 start-0 bg-white shadow-md lg:shadow-none lg:bg-transparent px-6 py-[30px] lg:p-0 transition-all duration-500"
         style={{
           clipPath: (state && "polygon(0 0, 100% 0, 100% 100%, 0 100%)") || "",
         }}
