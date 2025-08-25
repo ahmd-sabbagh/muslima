@@ -10,7 +10,7 @@ const SuggestedMatches = () => {
     hidden: {},
     visible: {
       transition: {
-        staggerChildren: 0.1,
+        staggerChildren: 0.2,
       },
     },
   };
@@ -23,7 +23,7 @@ const SuggestedMatches = () => {
       scale: 1,
       transition: {
         type: "spring",
-        stiffness: 400, // قوة السوستة
+        stiffness: 500, // قوة السوستة
         damping: 15, // كل ما قلّت → ارتداد أكتر
         bounce: 0.4, // درجة الارتداد
       },
