@@ -43,7 +43,7 @@ const Statistics = () => {
       rotate: 0,
       transition: {
         type: "spring",
-        stiffness: 400,
+        stiffness: 500,
         damping: 15,
         bounce: 0.4,
       },
@@ -55,7 +55,7 @@ const Statistics = () => {
       variants={parentVariants}
       initial="hidden"
       animate="visible"
-      className="flex items-center justify-around md:gap-8 w-full md:w-fit"
+      className="md:flex items-center justify-around md:gap-8 w-full md:w-fit hidden"
     >
       <motion.div
         variants={childVariants}

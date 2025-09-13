@@ -2,10 +2,10 @@
 import { useTranslations } from "next-intl";
 import React, { useState } from "react";
 
-
 import Distance from "./Distance";
 import Age from "./Age";
 import { SelectFromMenu } from "@/components";
+import { motion, Variants } from "framer-motion";
 
 const Filter = () => {
   const t = useTranslations();
@@ -53,23 +53,30 @@ const Filter = () => {
     e.preventDefault();
   };
 
+  const variants: Variants = {
+    init:{},
+    anim:{}
+  };
+
   return (
-    <form
-      onSubmit={onSubmit}
-      className="shadow-md rounded-xl bg-white p-[18px] md:p-8 mt-5 md:mt-10 grid items-end grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 md:gap-6"
-    >
-      <SelectFromMenu {...sexData} />
-      <Age {...ageData} />
-      <SelectFromMenu {...countryData} />
-      <SelectFromMenu {...cityData} />
-      <Distance {...kmData} />
-      <button
-        type="submit"
-        className="flex-c h-9 md:h-11 flex-1 p-3 bg-main rounded-xl w-full text-white font-bold"
+    <motion.div variants={variants}>
+      <form
+        onSubmit={onSubmit}
+        className="shadow-md rounded-xl bg-white p-[18px] md:p-8 mt-5 md:mt-10 grid items-end grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 md:gap-6"
       >
-        {t("search")}
-      </button>
-    </form>
+        <SelectFromMenu {...sexData} />
+        <Age {...ageData} />
+        <SelectFromMenu {...countryData} />
+        <SelectFromMenu {...cityData} />
+        <Distance {...kmData} />
+        <button
+          type="submit"
+          className="flex-c h-9 md:h-11 flex-1 p-3 bg-main rounded-xl w-full text-white font-bold"
+        >
+          {t("search")}
+        </button>
+      </form>
+    </motion.div>
   );
 };
 
