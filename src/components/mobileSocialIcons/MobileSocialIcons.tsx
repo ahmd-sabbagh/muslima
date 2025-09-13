@@ -54,28 +54,6 @@ const MobileSocialIcons: React.FC = () => {
     return null;
   }
   return (
-    // <div className="px-[15px] sticky bottom-5 w-full md:hidden z-[150] mt-11 md:mt-24">
-    //   <div className="p-4 rounded-xl bg-main box-shadow flex items-center justify-between">
-    //     {data.map((item, idx) => (
-    //       <Link
-    //         href={""}
-    //         key={idx}
-    //         className="relative w-10 h-10 md:w-[50px] md:h-[50px] rounded-full flex-c bg-white shadow-sm"
-    //       >
-    //         <div className="relative w-5 h-5">
-    //           <Image
-    //             src={item.icon}
-    //             alt="icon"
-    //             fill
-    //             loading="lazy"
-    //             sizes="20px"
-    //             className="object-contain"
-    //           />
-    //         </div>
-    //       </Link>
-    //     ))}
-    //   </div>
-    // </div>
     <div className="px-[15px] sticky bottom-5 w-full md:hidden z-[150] mt-11 md:mt-24">
       <motion.div
         variants={parentVariants}
