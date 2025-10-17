@@ -3,6 +3,7 @@ import "./globals.css";
 import { getLocale, getMessages } from "next-intl/server";
 import { NextIntlClientProvider } from "next-intl";
 import localFont from "next/font/local";
+import Providerr from "@/toolkit/Providerr";
 
 const janna_lt = localFont({
   src: [
@@ -27,7 +28,9 @@ export default async function RootLayout({
   return (
     <html lang={locale} dir={locale == "ar" ? "rtl" : "ltr"}>
       <NextIntlClientProvider messages={messages}>
-        <body className={`${janna_lt.className} antialiased`}>{children}</body>
+        <body className={`${janna_lt.className} antialiased`}>
+          <Providerr>{children}</Providerr>
+        </body>
       </NextIntlClientProvider>
     </html>
   );

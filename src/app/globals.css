@@ -1,17 +1,66 @@
+/* === Tailwind Imports === */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* === Theme Variables === */
 :root {
+  /* project colors */
   --title-color: #282929;
   --desc-color: #718096;
   --main-color: #72208d;
   --red-color: #fc5a5a;
+
+  /* shadcn colors */
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+
+  --card: #ffffff;
+  --card-foreground: #0a0a0a;
+
+  --popover: #ffffff;
+  --popover-foreground: #0a0a0a;
+
+  --primary: #1e1e1e;
+  --primary-foreground: #ffffff;
+
+  --secondary: #f5f5f5;
+  --secondary-foreground: #1e1e1e;
+
+  --muted: #f5f5f5;
+  --muted-foreground: #71717a;
+
+  --accent: #f5f5f5;
+  --accent-foreground: #1e1e1e;
+
+  --destructive: #ef4444;
+  --border: #e4e4e7;
+  --input: #e4e4e7;
+  --ring: #a1a1aa;
+
+  /* charts */
+  --chart-1: #2563eb;
+  --chart-2: #16a34a;
+  --chart-3: #facc15;
+  --chart-4: #ef4444;
+  --chart-5: #a855f7;
+
+  /* sidebar */
+  --sidebar: #ffffff;
+  --sidebar-foreground: #0a0a0a;
+  --sidebar-primary: #1e1e1e;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f5f5f5;
+  --sidebar-accent-foreground: #1e1e1e;
+  --sidebar-border: #e4e4e7;
+  --sidebar-ring: #a1a1aa;
 }
+
+
+/* === Utilities === */
 html {
   scroll-behavior: smooth;
 }
-/* container */
 .container {
   margin-left: auto;
   margin-right: auto;
@@ -22,26 +71,23 @@ html {
     padding-right: 15px;
   }
 }
-/* Small */
 @media (min-width: 768px) {
   .container {
     width: 750px;
   }
 }
-/* Medium */
 @media (min-width: 992px) {
   .container {
     width: 970px;
   }
 }
-/* Large */
 @media (min-width: 1200px) {
   .container {
     width: 1200px;
   }
 }
-/* container */
-/* colors */
+
+/* === Custom Colors / Helpers === */
 .text-gray {
   color: #4f4f4f;
 }
@@ -70,10 +116,13 @@ html {
   border-color: var(--main-color);
 }
 .box-shadow {
-  box-shadow: 0 0 20px #0000001a;
+  box-shadow: 0 0 20px 0px #0000000f;
 }
-/* colors */
-/* Ruols */
+@media (min-width: 768px) {
+  .box-shadow-md {
+    box-shadow: 0 0 20px 0px #0000000f;
+  }
+}
 .flex-c {
   display: flex;
   justify-content: center;
@@ -82,26 +131,12 @@ html {
 button {
   cursor: pointer;
 }
-/* Ruols */
-/* Chrome, Safari, Edge, Opera */
-input::-webkit-outer-spin-button,
-input::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-/* Firefox */
-input[type="number"] {
-  -moz-appearance: textfield;
-}
-/* hide scroll bar */
 .h-scroll::-webkit-scrollbar {
   display: none;
 }
-
 .h-scroll {
-  -ms-overflow-style: none; /* IE and Edge */
-  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 input,
 textarea {
@@ -112,9 +147,81 @@ textarea {
 input::placeholder,
 textarea::placeholder {
   font-size: 12px;
-  font-weight: 400;
   color: var(--desc-color);
 }
+
+.checkbox-wrapper-46 input[type="checkbox"] {
+  display: none;
+  visibility: hidden;
+}
+
+.checkbox-wrapper-46 .cbx {
+  margin: auto;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: pointer;
+}
+.checkbox-wrapper-46 .cbx span {
+  display: inline-block;
+  vertical-align: middle;
+  transform: translate3d(0, 0, 0);
+}
+.checkbox-wrapper-46 .cbx span:first-child {
+  position: relative;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  transform: scale(1);
+  vertical-align: middle;
+  border: 1px solid var(--main-color);
+  transition: all 0.2s ease;
+}
+.checkbox-wrapper-46 .cbx span:first-child svg {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 12px;
+  stroke-dashoffset: 10px;
+  transition: all 0.3s ease;
+  transition-delay: 0.1s;
+  transform: translate3d(0, 0, 0);
+}
+.checkbox-wrapper-46 .cbx span:last-child {
+  padding-left: 8px;
+}
+[dir="rtl"] .checkbox-wrapper-46 .cbx span:last-child {
+  padding-left: 0px;
+  padding-right: 8px;
+}
+.checkbox-wrapper-46 .cbx:hover span:first-child {
+  border-color: var(--main-color);
+}
+
+.checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child {
+  background: var(--main-color);
+  border-color: var(--main-color);
+  animation: wave-46 0.4s ease;
+}
+.checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child svg {
+  stroke-dashoffset: 0;
+}
+.checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child:before {
+  transform: scale(3.5);
+  opacity: 0;
+  transition: all 0.6s ease;
+}
+
+@keyframes wave-46 {
+  50% {
+    transform: scale(0.9);
+  }
+}
+/* checkbox */
 /* nav */
 @media (max-width: 1024px) {
   .nav-clip {

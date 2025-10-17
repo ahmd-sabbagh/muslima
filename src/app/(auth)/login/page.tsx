@@ -1,12 +1,11 @@
 import React from "react";
-import BgWhite from "../_components/BgWhite";
 import Image from "next/image";
 import { logo_reg } from "@/assets";
-import BgAuth from "../_components/BgAuth";
 import { useTranslations } from "next-intl";
 import SignByGoogle from "../_components/SignByGoogle";
 import Or from "../_components/Or";
 import LoginForm from "./LoginForm";
+import { BgAuth ,BgWhite} from "@/components";
 
 const LoginPage = () => {
   const t = useTranslations();

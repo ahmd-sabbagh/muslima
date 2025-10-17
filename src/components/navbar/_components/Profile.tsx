@@ -8,7 +8,7 @@ const Profile = () => {
   return (
     <Link href={"/profile"} className="flex items-center gap-5 p-[6px] border border-color rounded-[50px] bg-white">
       <div className="flex items-center gap-3">
-        <div className="w-8 h-8 relative">
+        <div className="w-8 h-8 relative rounded-full overflow-hidden">
           <Image
             src={profile_default}
             alt="profile image"

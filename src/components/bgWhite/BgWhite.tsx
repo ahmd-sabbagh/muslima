@@ -2,7 +2,7 @@
 import { CHILDREN } from "@/utils/dtos";
 import { motion } from "framer-motion";
 import React from "react";
-const BgWhite = ({ children }: CHILDREN) => {
+const BgWhite:React.FC<CHILDREN> = ({ children }) => {
   return (
     <motion.div
       className="max-w-[520px] rounded-[20px] bg-white p-4 sm:p-5 md:px-[47px] md:pt-[21px] md:pb-10 mx-auto"

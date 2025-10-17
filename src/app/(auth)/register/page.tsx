@@ -1,10 +1,9 @@
 import React from "react";
-import BgWhite from "../_components/BgWhite";
-import BgAuth from "../_components/BgAuth";
 import { useTranslations } from "next-intl";
 import SignByGoogle from "../_components/SignByGoogle";
 import Or from "../_components/Or";
 import RegisterForm from "./RegisterForm";
+import { BgAuth,BgWhite } from "@/components";
 
 const RegisterPage = () => {
   const t = useTranslations();

@@ -11,6 +11,7 @@ interface Props {
   state: string;
   setState: (value: string) => void;
   className?: string;
+  condition?: string;
 }
 
 const SelectFromMenu = ({
@@ -19,6 +20,7 @@ const SelectFromMenu = ({
   state,
   setState,
   className,
+  condition,
 }: Props) => {
   const [open, setOpen] = useState<boolean>(false);
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -27,8 +29,13 @@ const SelectFromMenu = ({
   }, [buttonRef]);
   return (
     <div className={className}>
-      <h4 className="text-gray text-sm md:text-base">{title}</h4>
-      <div className="relative bg-[#F5F7F9] mt-1 rounded-xl border border-[#A8A8C324] desc-color">
+      {!condition && (
+        <h4 className="text-gray text-sm md:text-base">{title}</h4>
+      )}
+      <div className={cn("relative mt-1 rounded-xl border border-[#A8A8C324] desc-color",condition ? "h-[52px] bg-white" :"bg-[#F5F7F9]")}>
+        {condition && (
+          <h4 className="absolute text-xs  px-1 top-[-8px] start-4">{title}</h4>
+        )}
         <button
           type="button"
           className="flex items-center justify-between w-full h-9 md:h-11 px-3"
@@ -67,8 +74,8 @@ const SelectFromMenu = ({
                   key={idx}
                   className="px-4 py-2 block w-full text-start bg-white transition hover:bg-gray-100"
                   onClick={() => {
-                    setState(item)
-                    setOpen(false)
+                    setState(item);
+                    setOpen(false);
                   }}
                 >
                   {item}

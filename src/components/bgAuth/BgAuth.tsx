@@ -6,7 +6,7 @@ interface Props {
   className?: string;
 }
 
-const BgAuth = ({ children, className }: Props) => {
+const BgAuth:React.FC<Props> = ({ children, className }) => {
   return (
     <section className="relative min-h-screen flex-c">
       <div className="absolute w-full h-full top-0 start-0 z-[1]">

@@ -14,7 +14,7 @@ interface Props {
   className?:string
 }
 
-const Input = ({
+const Input = ({ 
   type = "text",
   lable,
   placeholder,

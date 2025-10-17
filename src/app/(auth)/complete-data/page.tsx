@@ -1,9 +1,8 @@
 import React from "react";
-import BgAuth from "../_components/BgAuth";
-import BgWhite from "../_components/BgWhite";
 import { useTranslations } from "next-intl";
 import Form from "./Form";
 import Content from "./Content";
+import { BgAuth, BgWhite } from "@/components";
 
 const CompleteDataPage = () => {
   const t = useTranslations();
